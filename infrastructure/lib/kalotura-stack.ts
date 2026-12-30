@@ -62,7 +62,7 @@ export class KaloturaStack extends cdk.Stack {
     // ─── Lambda ────────────────────────────────────────────────────────────────
     const apiFunction = new lambdaNodejs.NodejsFunction(this, 'ApiFunction', {
       functionName: 'kalotura-api',
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       entry: path.join(__dirname, '../../backend/src/index.ts'),
       // Tell CDK to resolve project root from the backend directory
       depsLockFilePath: path.join(__dirname, '../../backend/package-lock.json'),
